@@ -1,0 +1,41 @@
+/* styles.css — VolunteerHub demo */
+:root{
+  --bg:#f7fbff; --card:#ffffff; --accent:#1f7a4c; --muted:#6b7280; --maxw:1100px;
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:#07221a}
+.header{display:flex;justify-content:space-between;align-items:center;padding:18px 16px;background:linear-gradient(90deg,#eaf7f0,#ffffff)}
+.brand h1{margin:0;font-size:1.6rem}
+.tag{margin:4px 0 0;color:var(--muted)}
+.container{max-width:var(--maxw);margin:18px auto;padding:0 16px}
+.controls{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}
+.controls input, .controls select{padding:8px;border:1px solid #e3f0ea;border-radius:6px;min-width:180px}
+.btn{background:var(--accent);color:#fff;border:none;padding:8px 12px;border-radius:6px;cursor:pointer}
+.btn.small{padding:6px 8px;font-size:0.9rem}
+.content{display:grid;grid-template-columns:1fr 360px;gap:16px}
+.list{display:flex;flex-direction:column;gap:12px}
+.card{background:var(--card);padding:12px;border-radius:8px;border:1px solid #e9f3ef;cursor:pointer;display:flex;justify-content:space-between;align-items:flex-start}
+.card h4{margin:0 0 6px;font-size:1rem}
+.muted{color:var(--muted);font-size:0.9rem}
+.chips{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}
+.chip{background:#f0fff5;padding:6px 8px;border-radius:999px;font-size:0.85rem;border:1px solid #e6f4ea}
+.panel{background:var(--card);padding:12px;border-radius:8px;border:1px solid #e9f3ef;min-height:240px}
+.stats{display:flex;gap:12px;margin:12px 0}
+.stats div{background:#f6fffa;padding:10px;border-radius:8px;text-align:center;flex:1}
+#registrationList{list-style:none;padding:0;margin:0}
+#registrationList li{padding:8px;border-bottom:1px dashed #eef8f0}
+
+/* modal */
+.modal{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(2,10,6,0.25)}
+.modal.hidden{display:none}
+.modal-content{background:var(--card);padding:16px;border-radius:10px;max-width:520px;width:94%;position:relative;border:1px solid #e9f3ef}
+.close{position:absolute;right:8px;top:8px;background:none;border:none;font-size:18px;cursor:pointer}
+
+.footer{text-align:center;padding:12px;font-size:0.9rem;color:var(--muted);margin-top:18px}
+
+/* responsive */
+@media (max-width:880px){
+  .content{grid-template-columns:1fr}
+  .panel{order:2}
+}

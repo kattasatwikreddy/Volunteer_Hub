@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>VolunteerHub — Connect & Volunteer</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="brand"><h1>VolunteerHub</h1><p class="tag">Find local volunteering events — give time, get impact</p></div>
+    <nav class="nav">
+      <button id="openCreate" class="btn">Create Event</button>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="controls">
+      <input id="searchBox" placeholder="Search events or location..." />
+      <select id="categoryFilter"><option value="">All Categories</option></select>
+      <button id="clearBtn" class="btn small">Clear</button>
+    </section>
+
+    <section class="content">
+      <aside class="list" id="eventList" aria-label="Events list">
+        <!-- Event cards -->
+      </aside>
+
+      <section class="panel" id="rightPanel">
+        <div id="dashboard">
+          <h2>Volunteer Dashboard</h2>
+          <p class="muted">No participation yet. Register for events to see hours and achievements.</p>
+          <div class="stats">
+            <div><strong id="hours">0</strong><div class="muted">Hours</div></div>
+            <div><strong id="eventsCount">0</strong><div class="muted">Events</div></div>
+          </div>
+          <h3>Your Registrations</h3>
+          <ul id="registrationList"></ul>
+        </div>
+      </section>
+    </section>
+  </main>
+
+  <!-- Modal for event details / create -->
+  <div id="modal" class="modal hidden" role="dialog" aria-modal="true">
+    <div class="modal-content">
+      <button id="closeModal" class="close">✕</button>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <footer class="footer"></footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
